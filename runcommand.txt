@@ -1,0 +1,9 @@
+AT TERMINAL 1
+
+cd "C:\Users\yusuf\Desktop\ai-first-crm-hcp-main\ai-first-crm-hcp-main\backend"
+python -m uvicorn main:app --reload --port 8000
+
+AT TERMINAL 2
+
+cd "C:\Users\yusuf\Desktop\ai-first-crm-hcp-main\ai-first-crm-hcp-main"
+npm run dev
